@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>T3</title>
+</head>
+<body>
+    
+    
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Layout com Divs</title>
+
+<style>
+    body {
+        background-color: #8ac8ed;
+        display: flex;
+        justify-content: center;
+        margin-top: 40px;
+        font-family: Arial, sans-serif;
+    }
+
+    .container {
+        width: 800px;
+        border: 3px solid black;
+    }
+
+    .box {
+        border: 2px solid black;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 22px;
+        font-weight: bold;
+    }
+
+    .linha {
+        display: flex;
+    }
+
+    .topo {
+        height: 80px;
+    }
+
+    .meio {
+        height: 200px;
+    }
+
+    .centro {
+        height: 80px;
+    }
+
+    .baixo {
+        height: 120px;
+    }
+
+    .rodape {
+        height: 80px;
+    }
+
+    /* Proporções */
+    .w20 { flex: 1; }
+    .w40 { flex: 2; }
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+    <!-- 1 -->
+    <div class="box topo">1</div>
+
+    <!-- 2, 3, 4 -->
+    <div class="linha meio">
+        <div class="box w20">2</div>
+        <div class="box w40">3</div>
+        <div class="box w40">4</div>
+    </div>
+
+    <!-- 5 -->
+    <div class="box centro">5</div>
+
+    <!-- 6, 7, 8, 9, 10 -->
+    <div class="linha baixo">
+        <div class="box w20">6</div>
+        <div class="box w20">7</div>
+        <div class="box w20">8</div>
+        <div class="box w20">9</div>
+        <div class="box w20">10</div>
+    </div>
+
+    <!-- 11 -->
+    <div class="box rodape">11</div>
+
+</div>
+
+</body>
+</html>
+
+  <T3 src="./segundo_trimestre" controls="true"></T3>
+</body>
+</html>

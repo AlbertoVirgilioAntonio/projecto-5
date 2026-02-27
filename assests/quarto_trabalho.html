@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Meu Site Moderno</title>
+
+    <style>
+        /* Reset básico */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background-color: #f4f4f4;
+        }
+
+        /* Cabeçalho */
+        .header {
+            background: linear-gradient(90deg, #4e73df, #1cc88a);
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        /* Menu */
+        .menu {
+            background-color: #333;
+            padding: 10px;
+            text-align: center;
+        }
+
+        .menu a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        .menu a:hover {
+            color: #1cc88a;
+        }
+
+        /* Container principal */
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 30px auto;
+            display: flex;
+            gap: 20px;
+        }
+
+        /* Conteúdo */
+        .content {
+            flex: 3;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        /* Sidebar */
+        .sidebar {
+            flex: 1;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        /* Cards */
+        .card {
+            background: #f8f9fc;
+            padding: 15px;
+            margin-bottom: 15px;
+            border-left: 5px solid #4e73df;
+            border-radius: 5px;
+        }
+
+        /* Rodapé */
+        .footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+
+        /* Responsivo */
+        @media (max-width: 768px) {
+            .container {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>Meu Site Moderno</h1>
+        <p>Feito por IMCL</p>
+    </div>
+
+    <div class="menu">
+        <a href="T1.html">CSS</a>
+        <a href="T2.html">Selectores</a>
+        <a href="T3.html">Divs</a>
+        <a href="T4.html">Estrutura</a>
+    </div>
+
+    <div class="container">
+        <div class="card">
+    <h1> Introdução ao CSS </h1>
+<p>O CSS (Cascading Style Sheets), ou Folhas de Estilo em Cascata, é uma linguagem 
+utilizada para definir a apresentação visual de páginas web escritas em HTML ou XML. 
+Enquanto o HTML é responsável pela estrutura 0e pelo conteúdo de uma página, o CSS 
+cuida da sua aparência, como cores, fontes, tamanhos, espaçamentos, alinhamentos e 
+layouts. 
+Desde o surgimento da web, a necessidade de separar conteúdo de apresentação tornou
+se evidente. No início, os estilos eram definidos diretamente no HTML, o que tornava 
+os sites difíceis de manter e atualizar. Com o CSS, foi possível criar páginas mais 
+organizadas, flexíveis e profissionais. 
+Atualmente, o CSS é uma das principais tecnologias da web, juntamente com HTML e 
+JavaScript. Ele é utilizado em praticamente todos os sites modernos e continua 
+evoluindo para atender às novas necessidades de design responsivo, acessibilidade e 
+experiência do usuário.</p>
+        </div>
+
+        <div class="sidebar">
+             <h2>Selectores em CSS</h2>
+
+<li>O quê são seletores em CSS? </li>
+<p>Os seletores são usados para "selecionar" elementos HTML que você quer 
+modificar com regras de estilo. 
+
+Exemplo básico: 
+p {  color: blue;} 
+Aqui, o seletor p seleciona todas as tags <p> da página e define a cor do texto como 
+azul. </p>
+
+    </div>
+
+    <div class="footer">
+        <p>© 2025/2026 - IMCL | Desenvolvido em HTML & CSS</p>
+    </div>
+
+</body>
+</html>
